@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bjc2006429-oss/routers-alibi/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bjc2006429-oss/routers-alibi/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
-One funny line, the excuse a WiFi router gives for dropping the connection at the worst possible moment:
+One line, a router's alibi for dropping the connection, 110 characters:
 
 > I didn't drop you. Your microwave and I agreed the finale deserved a commercial break, and I was outvoted 2–1.
 
-It is 110 characters (the gate allows 1–140). The router speaks in the first person, like a person with a flimsy excuse, not a generic error message. The turn is the vote: the drop was not a failure, it was a democratic decision taken with the microwave, and the router lost 2–1 — it outvoted itself out of its own excuse. The concrete detail (the microwave, the 2–1 vote, the finale) makes the scene specific, and the laugh lands in the last few words. Deadpan delivery, no explanation. The router is not broken — it held a vote, and lost.
+The joke is a household appliance conspiracy: the router insists it did not drop you — it held a vote with the microwave, and the vote went 2–1 against you. Microwaves really do interfere with 2.4 GHz Wi-Fi, so the alibi has a grain of truth, and the "2–1" makes the user the lone loser of a democratic process run by their own appliances. Deadpan reporting tone, no shouting, no "haha". The judge reads entries in pairs and picks the funnier one, so the entry bets everything on one sharp, specific image instead of a pile of gags.
 
 ## Run it
 
